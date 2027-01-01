@@ -22,6 +22,7 @@ Nx Witness サーバーと同じ PC で動き、機器からの通知の受け�
 - 本ソフトウェアの使用には、**使用許諾契約書**（[日本語](EULA.ja.txt) / [English](EULA.en.txt)）への同意が必要です。インストール時と、管理画面への最初のログイン時にも表示されます。
 - ライセンスの登録前は、初回起動日から 14 日間、評価の目的で使用できます。
 - 本ソフトウェアの再配布はできません。
+- 個人情報の取り扱いは[プライバシーポリシー](PRIVACY.md)を参照してください。
 
 ## 商標
 
@@ -37,4 +38,5 @@ This repository hosts **installers only**. The source code is not public.
 
 - **Download:** see [Releases](../../releases). Windows 10 / 11 / Server 2016 or later (64-bit): `.msi`. Ubuntu 20.04 or later (amd64): `.deb`. Supported Nx Witness version: 6.1.
 - **License:** You must accept the End User License Agreement ([English](EULA.en.txt) / [日本語](EULA.ja.txt)), which is also shown during installation and at the first login to the admin page. Before a license is registered, the software can be used for evaluation for 14 days from the first start. Redistribution is not permitted.
+- **Privacy:** See the [Privacy Policy](PRIVACY.md).
 - **Trademarks:** Nx Witness and other third-party product names and trademarks belong to their respective owners. This software is not provided, endorsed, or warranted by those vendors.
